@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2026.11.23",
+  "version": "2026.11.29",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -2831,6 +2831,69 @@
           "url": "mailto:sensescan.app@gmail.com",
           "externo": false,
           "rel": []
+        }
+      ],
+      "activa": true
+    },
+    {
+      "id": "sonarpad",
+      "nombre": "SonarPad",
+      "categoria": "texto-voz",
+      "orden": 71,
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "html": "Aplicación accesible y multiplataforma desarrollada por Ambrogio Riili para Windows, macOS, Android, iPhone y iPad. Integra edición y lectura de documentos, síntesis de voz, reproducción multimedia, podcasts, fuentes RSS y creación de audiolibros MP3 en un solo entorno."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "Permite trabajar con documentos de texto, PDF, DOCX, EPUB, HTML y hojas de cálculo, así como guardar marcadores de lectura y de reproducción. La versión de Windows incorpora transcripción de audio con Whisper / faster-whisper y opciones de voz como Microsoft Edge Neural y SAPI5. Algunas funciones varían según la plataforma."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "Fue diseñada con atención a la navegación mediante teclado y a lectores de pantalla como NVDA y JAWS en Windows, VoiceOver en dispositivos Apple y TalkBack en Android."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "<strong>Licencia:</strong> aunque el código fuente del proyecto de Windows puede consultarse en GitHub, sus condiciones lo describen como <em>source-available</em>, no como software libre o de código abierto en sentido estricto. El uso comercial, la redistribución y la creación de obras derivadas requieren autorización escrita."
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Visitar el sitio oficial de SonarPad en español",
+          "url": "https://www.sonarpad.com/index.php?lang=es",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Descargar SonarPad para Windows, macOS, Android o iOS",
+          "url": "https://www.sonarpad.com/download.php?lang=es",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Obtener SonarPad para iPhone o iPad en App Store",
+          "url": "https://apps.apple.com/es/app/sonarpad/id6773411885",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Consultar el código fuente de SonarPad para Windows y sus condiciones de licencia",
+          "url": "https://github.com/Ambro86/Sonarpad",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
         }
       ],
       "activa": true
