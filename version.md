@@ -1,8 +1,18 @@
 ## 📌 Historial de Versiones  
 
-📅 **Última actualización:** 2026-03-19  
+📅 **Última actualización:** 2026-11-30  
 ✍️ **Autor:** Katherine Vargas [(KathWare)](https://kathware.com.ar)  
 
+
+---
+
+### Catálogo de apps 2026.11.30.1 — 30/11/2026
+
+- Incorporada la ficha de Phonon for NVDA, recomendada por Katherine para libros, subtítulos y lecturas prolongadas.
+- Catálogo con 73 aplicaciones en 11 categorías; se conservan las fichas existentes, incluida Instinct.
+- Sincronizadas la versión de `apps.json` y la entrada `recursos.apps` de `version.json`, que estaba desactualizada.
+- Actualizado el inventario del README. Las versiones de frases, anuncios y colaboraciones se conservan.
+- Este cambio actualiza los datos públicos del repositorio; la instalación de los lectores en WordPress se realiza por separado.
 
 ---
 

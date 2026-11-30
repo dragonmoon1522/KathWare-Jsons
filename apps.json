@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2026.11.30",
+  "version": "2026.11.30.1",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -2921,6 +2921,38 @@
         {
           "texto": "Consultar el código fuente de SonarPad para Windows y sus condiciones de licencia",
           "url": "https://github.com/Ambro86/Sonarpad",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        }
+      ],
+      "activa": true
+    },
+    {
+      "id": "phonon-for-nvda",
+      "nombre": "Phonon for NVDA",
+      "categoria": "texto-voz",
+      "orden": 73,
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "html": "Complemento para NVDA que incorpora el motor Phonon y permite escuchar textos con voces naturales generadas en el propio equipo, sin conexión para la síntesis de voz."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "Lo probé con libros y subtítulos y me dio muy buenos resultados. Lo recomiendo especialmente para lecturas prolongadas; para navegar por el equipo podés seguir usando el sintetizador que te resulte más ágil y conocido."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "Requiere NVDA de 64 bits, versión 2026.2 o posterior, Windows 10 o posterior y un procesador compatible con AVX2. También permite importar voces compatibles. Consultá la documentación del proyecto para la instalación, los ajustes y las opciones de descarga."
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Consultar Phonon for NVDA, su documentación y las opciones de descarga",
+          "url": "https://github.com/OnjLouis/phononNVDA",
           "externo": true,
           "rel": [
             "noopener",
