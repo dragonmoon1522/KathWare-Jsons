@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2026.11.29",
+  "version": "2026.11.30",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -1958,10 +1958,42 @@
       "activa": true
     },
     {
+      "id": "instinct",
+      "nombre": "Instinct",
+      "categoria": "IA",
+      "orden": 44,
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "html": "Asistente personal de inteligencia artificial con el que podés interactuar desde WhatsApp para consultar información, trabajar con documentos y realizar distintas tareas."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "Una de las funciones que más me llamó la atención es la posibilidad de convertir textos en audiolibros. Lo probé con un capítulo de una novela, tanto con una sola voz como con tres voces diferentes para la narración y los personajes."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "Si vas a trabajar con documentos privados u obras inéditas, revisá las opciones de privacidad y desactivá el uso de tus contenidos para entrenamiento. Si querés comercializar los audios generados, consultá previamente las condiciones de uso y las licencias de las voces."
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Visitar el sitio oficial de Instinct",
+          "url": "https://instinct.com/",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        }
+      ],
+      "activa": true
+    },
+    {
       "id": "toki",
       "nombre": "Toki",
       "categoria": "IA",
-      "orden": 44,
+      "orden": 45,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2012,7 +2044,7 @@
       "id": "blackie-fm",
       "nombre": "Blackie FM",
       "categoria": "inclasificables",
-      "orden": 45,
+      "orden": 46,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2054,7 +2086,7 @@
       "id": "global66",
       "nombre": "Global66",
       "categoria": "inclasificables",
-      "orden": 46,
+      "orden": 47,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2087,7 +2119,7 @@
       "id": "mindkeeper",
       "nombre": "MindKeeper",
       "categoria": "inclasificables",
-      "orden": 47,
+      "orden": 48,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2111,7 +2143,7 @@
       "id": "mytherapy",
       "nombre": "MyTherapy",
       "categoria": "inclasificables",
-      "orden": 48,
+      "orden": 49,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2144,7 +2176,7 @@
       "id": "open-camera",
       "nombre": "Open Camera",
       "categoria": "inclasificables",
-      "orden": 49,
+      "orden": 50,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2186,7 +2218,7 @@
       "id": "niagara-launcher",
       "nombre": "Niagara Launcher",
       "categoria": "inclasificables",
-      "orden": 50,
+      "orden": 51,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2219,7 +2251,7 @@
       "id": "smart-launcher-6",
       "nombre": "Smart Launcher 6",
       "categoria": "inclasificables",
-      "orden": 51,
+      "orden": 52,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2252,7 +2284,7 @@
       "id": "womic",
       "nombre": "WO Mic",
       "categoria": "inclasificables",
-      "orden": 52,
+      "orden": 53,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2285,7 +2317,7 @@
       "id": "ava-closed-captions",
       "nombre": "Ava Closed Captions",
       "categoria": "inclasificables",
-      "orden": 53,
+      "orden": 54,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2327,7 +2359,7 @@
       "id": "wpcode-lite",
       "nombre": "WPCode Lite",
       "categoria": "wordpress",
-      "orden": 54,
+      "orden": 55,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2357,7 +2389,7 @@
       "id": "relevanssi",
       "nombre": "Relevanssi",
       "categoria": "wordpress",
-      "orden": 55,
+      "orden": 56,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2381,7 +2413,7 @@
       "id": "redirection",
       "nombre": "Redirection",
       "categoria": "wordpress",
-      "orden": 56,
+      "orden": 57,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2405,7 +2437,7 @@
       "id": "post-type-switcher",
       "nombre": "Post Type Switcher",
       "categoria": "wordpress",
-      "orden": 57,
+      "orden": 58,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2429,7 +2461,7 @@
       "id": "super-progressive-web-apps",
       "nombre": "Super Progressive Web Apps",
       "categoria": "wordpress",
-      "orden": 58,
+      "orden": 59,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2459,7 +2491,7 @@
       "id": "wp-armour",
       "nombre": "WP Armour — Honeypot Anti Spam",
       "categoria": "wordpress",
-      "orden": 59,
+      "orden": 60,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2487,7 +2519,7 @@
       "id": "all-in-one-wp-migration",
       "nombre": "All-in-One WP Migration and Backup",
       "categoria": "wordpress",
-      "orden": 60,
+      "orden": 61,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2511,7 +2543,7 @@
       "id": "wp-mail-smtp",
       "nombre": "WP Mail SMTP",
       "categoria": "wordpress",
-      "orden": 61,
+      "orden": 62,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2535,7 +2567,7 @@
       "id": "activitypub",
       "nombre": "ActivityPub",
       "categoria": "wordpress",
-      "orden": 62,
+      "orden": 63,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2559,7 +2591,7 @@
       "id": "f-droid",
       "nombre": "F-Droid",
       "categoria": "software-libre",
-      "orden": 63,
+      "orden": 64,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2592,7 +2624,7 @@
       "id": "droidify",
       "nombre": "Droidify",
       "categoria": "software-libre",
-      "orden": 64,
+      "orden": 65,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2625,7 +2657,7 @@
       "id": "tusky-for-mastodon",
       "nombre": "Tusky for Mastodon",
       "categoria": "software-libre",
-      "orden": 65,
+      "orden": 66,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2667,7 +2699,7 @@
       "id": "kathware-subtitlereader",
       "nombre": "KathWare SubtitleReader",
       "categoria": "mi-codigo",
-      "orden": 66,
+      "orden": 67,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2706,7 +2738,7 @@
       "id": "accessibility-player",
       "nombre": "Accessibility Player",
       "categoria": "mi-codigo",
-      "orden": 67,
+      "orden": 68,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2731,7 +2763,7 @@
       "id": "editor-markdown-kathware",
       "nombre": "Editor Markdown de KathWare",
       "categoria": "mi-codigo",
-      "orden": 68,
+      "orden": 69,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2752,7 +2784,7 @@
       "id": "kathware",
       "nombre": "KathWare",
       "categoria": "mi-codigo",
-      "orden": 69,
+      "orden": 70,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2788,7 +2820,7 @@
       "id": "sensescan",
       "nombre": "SenseScan",
       "categoria": "descripciones",
-      "orden": 70,
+      "orden": 71,
       "contenido": [
         {
           "tipo": "parrafo",
@@ -2839,7 +2871,7 @@
       "id": "sonarpad",
       "nombre": "SonarPad",
       "categoria": "texto-voz",
-      "orden": 71,
+      "orden": 72,
       "contenido": [
         {
           "tipo": "parrafo",
