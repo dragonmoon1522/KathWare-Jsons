@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2026.11.30.1",
+  "version": "2026.12.01.1",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -2953,6 +2953,47 @@
         {
           "texto": "Consultar Phonon for NVDA, su documentación y las opciones de descarga",
           "url": "https://github.com/OnjLouis/phononNVDA",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        }
+      ],
+      "activa": true
+    },
+    {
+      "id": "google-lookout",
+      "nombre": "Google Lookout — Visión asistida",
+      "categoria": "descripciones",
+      "orden": 74,
+      "contenido": [
+        {
+          "tipo": "parrafo",
+          "html": "Aplicación de Google para Android pensada para personas ciegas y con baja visión. Utiliza la cámara para leer textos y documentos, explorar el entorno, buscar objetos y describir imágenes. También permite recibir imágenes compartidas desde otras aplicaciones."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "Incluye modos de texto, documentos, exploración, búsqueda de objetos, etiquetas alimentarias, billetes e imágenes. Ofrece indicaciones para encuadrar documentos y herramientas para ajustar la voz, la velocidad de lectura y la presentación del texto. El modo Buscar puede indicar la dirección y la distancia de los objetos según las capacidades del dispositivo."
+        },
+        {
+          "tipo": "parrafo",
+          "html": "Está disponible en español, aunque algunas funciones dependen del idioma, el país y el dispositivo. Las descripciones detalladas y las preguntas sobre imágenes con inteligencia artificial se ofrecen en inglés. El modo de billetes reconoce dólares estadounidenses, euros y rupias indias; no reconoce pesos argentinos. Las etiquetas alimentarias están disponibles solo en determinados países."
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Obtener Google Lookout en Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.reveal",
+          "externo": true,
+          "rel": [
+            "noopener",
+            "noreferrer"
+          ]
+        },
+        {
+          "texto": "Consultar los modos y la ayuda oficial de Google Lookout",
+          "url": "https://support.google.com/accessibility/android/answer/9031274?hl=es",
           "externo": true,
           "rel": [
             "noopener",

@@ -4,14 +4,14 @@ Datos públicos utilizados por las herramientas, catálogos y páginas de [KathW
 
 **Este repositorio es un almacén de datos**, no un plugin de WordPress. Los lectores y componentes de presentación siguen siendo responsabilidad del sitio; subir un JSON no modifica automáticamente la página pública.
 
-**Catálogo de aplicaciones:** versión `2026.11.30.1`, actualizado el 30/11/2026.
+**Catálogo de aplicaciones:** versión `2026.12.01.1`, actualizado el 01/12/2026.
 
 ## Archivos actuales
 
 | Archivo | Datos | Estructura |
 | --- | --- | --- |
 | [`frases.json`](./frases.json) | 114 frases de KathWare Dice | Arreglo de objetos `{ "texto", "autor" }` |
-| [`apps.json`](./apps.json) | 73 aplicaciones en 11 categorías | `categorias`, `aplicaciones` |
+| [`apps.json`](./apps.json) | 74 aplicaciones en 11 categorías | `categorias`, `aplicaciones` |
 | [`anuncios.json`](./anuncios.json) | 15 fichas de servicios, emprendimientos y recomendaciones | `categorias`, `anuncios` |
 | [`colaboraciones.json`](./colaboraciones.json) | 6 formas de apoyar el sitio | `categorias`, `colaboraciones`, `contacto` |
 | [`version.json`](./version.json) | Versiones independientes de los recursos | `recursos` |

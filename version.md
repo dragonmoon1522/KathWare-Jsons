@@ -1,8 +1,19 @@
 ## 📌 Historial de Versiones  
 
-📅 **Última actualización:** 2026-11-30  
+📅 **Última actualización:** 2026-12-01  
 ✍️ **Autor:** Katherine Vargas [(KathWare)](https://kathware.com.ar)  
 
+
+---
+
+### Catálogo de apps 2026.12.01.1 — 01/12/2026
+
+- Incorporada Google Lookout — Visión asistida en «Descripciones que te simplifican la vida», con enlaces oficiales a Google Play y la ayuda de Google.
+- Descritos los modos de lectura, documentos, exploración, búsqueda, etiquetas, billetes e imágenes; aclaradas las limitaciones de idioma y disponibilidad, y que el modo de billetes no reconoce pesos argentinos.
+- Funciones contrastadas con la [ficha oficial de Google Play](https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.reveal) y la [documentación de Lookout](https://support.google.com/accessibility/android/answer/9031274?hl=es).
+- Confirmada y conservada la ficha existente de Instinct; no se agrega una segunda ficha.
+- Catálogo con 74 aplicaciones en 11 categorías. Actualizados el inventario del README, la versión de `apps.json` y `recursos.apps` en `version.json`.
+- Se conservan las 73 fichas anteriores y las versiones de frases, anuncios y colaboraciones.
 
 ---
 
