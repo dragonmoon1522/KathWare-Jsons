@@ -1,6 +1,6 @@
 {
   "esquema": "kathware-apps/v1",
-  "version": "2026.12.01.1",
+  "version": "2026.12.03",
   "introduccion": [
     "Un catálogo de apps que uso desde hace tiempo y otras que fui descubriendo en estos últimos meses, que se han convertido en herramientas y utilidades para el día a día. Además, recomendaciones de usuarios como vos.",
     "<strong>Advertencia:</strong> algunas apps podrían dejar de estar disponibles o mejorar o empeorar su accesibilidad. Sorry, eso no es mi culpa, es de los desarrolladores XD. ¿Empezamos?"
@@ -2828,7 +2828,7 @@
         },
         {
           "tipo": "parrafo",
-          "html": "SenseScan está en prueba abierta. Por el momento se ofrece en español e inglés; su desarrollador anunció que el alemán llegará próximamente. Busca personas que prueben la aplicación, comuniquen problemas y sugieran otros tipos de códigos, así como colaboradoras y colaboradores para traducirla a más idiomas."
+          "html": "La primera versión pública de SenseScan ya está disponible en Google Play. Por el momento se ofrece en español e inglés; su desarrollador anunció que el alemán llegará próximamente. Busca personas que prueben la aplicación, comuniquen problemas y sugieran otros tipos de códigos, así como colaboradoras y colaboradores para traducirla a más idiomas."
         },
         {
           "tipo": "parrafo",
@@ -2841,7 +2841,7 @@
       ],
       "enlaces": [
         {
-          "texto": "Instalar o unirse a la prueba abierta de SenseScan para Android en Google Play",
+          "texto": "Instalar SenseScan para Android desde Google Play",
           "url": "https://play.google.com/store/apps/details?id=io.github.martinbalda.sensescan",
           "externo": true,
           "rel": [
